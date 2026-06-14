@@ -1,0 +1,228 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-size: 62.5%;
+}
+.regular-txt{
+    font-weight: 400;
+}
+main{
+    width: 100%;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url("assets/bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+main::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100dvh;
+    background-color: rgba(15,15,15,0.15);
+    backdrop-filter: blur(15px);
+}
+
+main .weather{
+    position: relative;
+    z-index: 10;
+    width:400px;
+    border-radius: 10px;
+    backdrop-filter: blur(80px);
+    height:550px;
+    background:linear-gradient(to top , rgba(0,0,0,0.15),rgba(255,255,255,0.15));
+    padding:15px;
+}
+
+.input-container {
+    width:100%;
+    position: relative;
+    margin-bottom: 2rem;
+}
+.city-input{
+    width:100%;
+    border:3px solid transparent;
+    border-radius: 4rem;
+    background-color: rgba(0,0,0,0.15);
+    padding:1.2rem 1.6rem;
+    outline: none;
+    font-weight: 500;
+    transition: 0.25s border;
+    color:rgba(255,255,255,0.9);
+    padding-right: 5rem;
+}
+.city-input:focus{
+    border:3px solid rgba(0,0,0,0.15);
+}
+.city-input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.search-btn{
+ position: absolute;
+ right:1.6rem;
+ top:50%;
+ transform: translateY(-50%);
+ background-color: transparent;
+ border:none;
+ font-size:2.5rem;
+ display: flex;
+ cursor:pointer;
+ color: rgba(255,255,255,0.7);
+}
+
+.weather-info{
+    padding-inline: 2px;
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap:3.5rem;
+}
+.location-date-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.location{
+    display: flex;
+    align-items: center;
+    gap:0.8rem;
+}
+.location i{
+    font-size:2.4rem;
+}
+.location h4{
+    font-size: 2rem;
+}
+.location-date-container h5{
+    font-size: 1.8rem;
+}
+.weather-summary-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.weather-summary-img{
+    width: 120px;
+    height: 120px;
+}
+.weather-summary-info{
+    padding-right: 1rem;
+    text-align: end;
+    text-overflow: ellipsis;
+    white-space: no-wrap;
+    overflow: hidden;
+   user-select: none;
+   cursor:pointer
+}
+.weather-summary-info h1{
+    font-size: 2.2rem;
+}
+.weather-summary-info h3{
+    font-size: 1.8rem;
+}
+.weather-condition-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 2px;
+}
+.condition-item{
+     display: flex;
+     align-items: center;
+     gap:7px;
+}
+.condition-item i{
+    font-size: 2.8rem;
+    font-weight: 400;
+}
+.condition-item .condition-item-child{
+    margin-top:4px;
+}
+.condition-item-child h5{
+    font-size:1.6rem
+}
+.forecast-items-container{
+    display: flex;
+    width: 100%;
+    overflow-x:scroll;
+    gap:1.8rem;
+    scroll-behavior: smooth;
+    scrollbar-width: auto;
+    cursor: pointer;
+    padding-bottom: 1rem;
+}
+.forecast-items-container::-webkit-scrollbar {
+    height: 10px; /* Horizontal scrollbar ki height define karo */
+}
+.forecast-items-container::-webkit-scrollbar-track{
+    background-color: rgba(0,0,0,0.1);
+    border-radius: 2rem;
+}
+.forecast-items-container::-webkit-scrollbar-thumb{
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 2rem;
+}
+.forecast-item{
+    flex-shrink: 0;
+    min-width: 12rem;
+    background-color: rgba(255,255,255,0.12);
+    border-radius: 6px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:5px;
+    transition: 0.3s background;
+}
+.forecast-item:hover{
+    background-color: rgba(255,255,255,0.2);
+}
+.forecast-item-img{
+    width:50px;
+    height:50px;
+}
+.forecast-item-date{
+    font-size: 1.5rem;
+}
+.forecast-item-temp{
+    font-size: 1.5rem;
+}
+
+.section-message{
+    width: 100%;
+    margin-top:22%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap:0.6rem;
+    color: white;
+}
+.section-message img{
+    height: 200px;
+    width: fit-content;
+     margin-bottom: 2rem;
+}
+.section-message h1{
+   font-size: 2.2rem; 
+}
+.section-message h3{
+    font-size: 1.6rem;
+}
+
+
+
+
